@@ -1,0 +1,10 @@
+{
+  "name": "kreativespark-survey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KreativeSpark parent survey — saves responses to responses.json",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

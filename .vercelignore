@@ -1,0 +1,6 @@
+# Keep local-only files out of the Vercel deployment (they would otherwise be public).
+responses.json
+responses.json.tmp
+server.js
+.env*
+node_modules
